@@ -1,10 +1,10 @@
-# Bahan materi kelas XII
+
 Langkah-langkah yang harus dilakukan:
 
-1. Silahkan kalian fork untuk memasukan kedalam repository kalian masing-masing
-2. Setelah di fork silahkan kalian lakukan cloning dari repo hasil fork
+1. Silahkan fork untuk memasukan kedalam repository pribadi
+2. Setelah di fork lakukan cloning dari repo hasil fork
 ```bash
-git clone nama-repo-masing-masing
+git clone nama-repo-pribadi
 cd dataweb
 ```
 3. Membuat file .env
